@@ -13,6 +13,4 @@ Percoso per diventare un java developer.
 - Modulo 3: OOP
 - Modulo 4: Java intermedio e avanzato
 - Modulo 5: Strumenti professionali
-
 - Modulo 6: Database e SQL
-
