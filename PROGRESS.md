@@ -1,6 +1,5 @@
 # Progress
-
-Ultimo aggiornamento: 2026-11-16
+Ultimo aggiornamento: 2026-11-28
 
 ## Modulo 0: Ambiente e strumenti - COMPLETATO (9/10)
 Cosa so fare:
@@ -13,13 +12,24 @@ Punti deboli:
 - Tendo a non scrivere la previsione prima di eseguire un comando
 - A volte non rispondo a tutte le domande dell'esercizio
 
-## Modulo 1: Git e GitHub - IN CORSO
-Fatto: init, status, add, commit, push, .gitignore, branch, merge
-Da fare: conflitti, Pull Request, code review
+## Modulo 1: Git e GitHub - COMPLETATO (7,5/10)
+Cosa so fare:
+- repository
+- branch
+- PR
+- conflitti
+- review
+- pulizia dei branch
+- clone
+
+Punti deboli:
+- prevedere prima di eseguire
+- -d contro -D
+- git status non contatta GitHub
+- attenzione ai refusi
 
 ## Prossimo obiettivo
-Completare il Modulo 1, poi Modulo 2 (Java Fundamentals).
-
+Modulo 2 (Java Fundamentals).
 
 ## Dettagli:
 Ambiente:   windows 10, 
@@ -30,4 +40,4 @@ Ambiente:   windows 10,
             editor: VSCODE,
             usernam github: cri922, 
             percorso del repository:C:\Users\cri92\java-learning.
-Lezione in corso: Lezione 7 i branch
+Lezione in corso: iniziare modulo 2
